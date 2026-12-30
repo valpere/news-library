@@ -1,6 +1,6 @@
 // Seed a synthetic store with one material: add the URL, then complete its fetch with
 // the given text (no network). For smoke tests against throwaway data directories only.
-// usage: go run ./minions/seed-text -data DIR -url URL -text TEXT [-filter-rules JSON [-filter-threshold T]]   (prints the item id)
+// usage: go run ./scripts/seed-text -data DIR -url URL -text TEXT [-filter-rules JSON [-filter-threshold T]]   (prints the item id)
 // -filter-rules are the service's -filter-rules (and -filter-threshold): the item is judged by them like a fetched one.
 // The fetch queue of DIR must be empty beforehand: the next due job is the one completed.
 package main

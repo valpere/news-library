@@ -29,7 +29,7 @@ Run `make build` first. A failure is recorded and exits nonzero.
 `python3 minions/search_eval.py --cases tmp/search-cases.json --output tmp/search-eval-01`
 queries the authenticated read API of an already running loopback site. Each
 case has `query`, optional `modes` (default `["fts"]`), `expected_ids`, `limit`
-(1–100), and `filters` (category/tags/read/state/usefulness/filter/sort).
+(1–100), and `filters` (category/tags/state/usefulness/filter/sort).
 Example: `[{"query":"HTTP cache","modes":["fts","hybrid"],"expected_ids":[1,2]}]`.
 It records returned IDs, latency, actual search mode, index coverage, warnings,
 expected-hit recall and reciprocal rank. Failed cases remain failures; an empty

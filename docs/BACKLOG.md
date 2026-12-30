@@ -15,7 +15,7 @@ M1, основний цикл M2, M3, M4 та діалогова головна 
 recovery використовуються лише в межах явно дорученої вибірки.
 
 - Браузерні смоки в `scripts/` засівають текст через `scripts/smoke_seed.py`
-  (`minions/seed-text`) до старту сервісу, бо fetch з loopback заборонено. Усі
+  (`scripts/seed-text`) до старту сервісу, бо fetch з loopback заборонено. Усі
   одинадцять пройшли 2026-11-21 (Chrome); `minions/live_chat_smoke.py` і
   `minions/live_semantic_smoke.go` після переведення не запускалися (live, лише явно).
 - Free-only OpenRouter пройшов один ізольований live digest test після
